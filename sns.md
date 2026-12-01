@@ -29,10 +29,11 @@ permalink: /sns/
       X (旧Twitter) — @ginbkk
     </a>
 
-
+<!--
 <a href="https://example.com" target="_blank" rel="noopener noreferrer" style="display: block; padding: 15px; border: 1px solid #c5a880; border-radius: 6px; color: #c5a880; text-decoration: none; font-weight: bold; background-color: rgba(197, 168, 128, 0.08);">
       YouTube / なまえ　なまえ
     </a>
+    -->
 
     <!-- ▲ ここまで ▲ -->
   </div>
